@@ -1,16 +1,89 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**devmencionasse/devmencionasse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey there! I'm Mencionasse 👋
+### Full-Stack Web Developer & Minecraft Systems Engineer
 
-Here are some ideas to get you started:
+Building scalable web applications, high-performance Minecraft plugins, and custom server infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### 🚀 About Me
+
+I'm a developer passionate about turning ideas into functional code—whether it's a modern web app or a custom-engineered Minecraft network.
+
+- 💻 **Currently building:** Web applications with JavaScript, Python, Java, and modern frameworks.
+- 🎮 **Minecraft Engineering:** Developing custom plugins, packet-level mechanics, and optimized server systems.
+- 🧪 **Mindset:** Experimenting with new technologies, personal projects, and clean software architecture.
+- 📈 **Focus:** Continuous improvement through hands-on practice and performance optimization.
+
+---
+
+### 🎮 Minecraft Development
+
+#### Server Platforms & Proxies
+![Paper](https://img.shields.io/badge/Paper-343434?style=for-the-badge&logo=minecraft&logoColor=white)
+![Spigot](https://img.shields.io/badge/Spigot-ED8106?style=for-the-badge&logo=spigotmc&logoColor=white)
+![Purpur](https://img.shields.io/badge/Purpur-8A2BE2?style=for-the-badge&logo=minecraft&logoColor=white)
+![Folia](https://img.shields.io/badge/Folia-2E8B57?style=for-the-badge&logo=minecraft&logoColor=white)
+![Fabric](https://img.shields.io/badge/Fabric-DBD0B4?style=for-the-badge&logo=minecraft&logoColor=black)
+![Velocity](https://img.shields.io/badge/Velocity-00A8E8?style=for-the-badge&logo=minecraft&logoColor=white)
+![BungeeCord](https://img.shields.io/badge/BungeeCord-D2691E?style=for-the-badge&logo=minecraft&logoColor=white)
+
+#### Core Development & Build Tools
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Bukkit & Paper API](https://img.shields.io/badge/Bukkit_%26_Paper_API-4CAF50?style=for-the-badge&logo=minecraft&logoColor=white)
+![NMS & Packets](https://img.shields.io/badge/NMS_%26_Packet_Handling-B22222?style=for-the-badge&logo=java&logoColor=white)
+![Maven](https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+
+#### Libraries & APIs
+`ProtocolLib` • `PlaceholderAPI` • `LuckPerms` • `Adventure API` • `MiniMessage` • `FAWE (FastAsyncWorldEdit)`
+
+#### Infrastructure & Architecture
+`MySQL` • `Redis` • `Server Optimization` • `Server Security` • `Plugin Architecture`
+
+---
+
+### 🛠️ Tech Stack
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) |
+| **Database** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
+
+---
+
+### 🌐 Servers & Projects
+
+- **Avpn** —  Plugin de minecraft , focada na proteção contra vpn
+- **Portifolio Web** — Site para conhecer melhor a pessoa 
+- **CookieMC** — Servidor de Minecraft no qual fiz parte , que faturou mais de 5k  
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=6&theme=tokyonight"/>
+</div>
+
+---
+
+### 🌎 Connect With Me
+
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/SEU-ID-DISCORD)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU-LINKEDIN)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://SEU-SITE.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu-email@exemplo.com)
+
+---
+
+<div align="center">
+  <i>Thanks for visiting my profile! Feel free to explore my repositories or reach out.</i> ✨
+</div>
