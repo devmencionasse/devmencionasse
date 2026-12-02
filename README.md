@@ -1,9 +1,9 @@
 <div align="center">
 
 # Hey there! I'm Mencionasse 👋
-### Full-Stack Web Developer & Minecraft Systems Engineer
+### Full-Stack Web Developer, Minecraft Systems Engineer & Cybersecurity Enthusiast
 
-Building scalable web applications, high-performance Minecraft plugins, and custom server infrastructure.
+Building scalable web applications, high-performance Minecraft systems, and secure infrastructure.
 
 </div>
 
@@ -11,12 +11,25 @@ Building scalable web applications, high-performance Minecraft plugins, and cust
 
 ### 🚀 About Me
 
-I'm a developer passionate about turning ideas into functional code—whether it's a modern web app or a custom-engineered Minecraft network.
+I'm a developer passionate about turning ideas into functional, resilient code—spanning web applications, custom Minecraft networks, and cybersecurity.
 
-- 💻 **Currently building:** Web applications with JavaScript, Python, Java, and modern frameworks.
+- 💻 **Web Development:** Building applications with JavaScript, Python, Java, and modern web technologies.
+- 🛡️ **Cybersecurity:** Studying and applying offensive and defensive security concepts across applications, networks, and servers.
 - 🎮 **Minecraft Engineering:** Developing custom plugins, packet-level mechanics, and optimized server systems.
 - 🧪 **Mindset:** Experimenting with new technologies, personal projects, and clean software architecture.
-- 📈 **Focus:** Continuous improvement through hands-on practice and performance optimization.
+- 📈 **Focus:** Continuous improvement through hands-on practice, security awareness, and problem-solving.
+
+---
+
+### 🛡️ Cybersecurity
+
+Passionate about information security, defensive and offensive methodologies, and building resilient systems from the ground up.
+
+- **Application Security (AppSec):** Vulnerability assessment, secure coding practices, authentication/authorization flows, and mitigation of common flaws (OWASP Top 10 — XSS, SQLi, CSRF, IDOR).
+- **Network & Infrastructure Security:** Firewall configuration, traffic analysis, Linux hardening, access control (least privilege), and secure service deployment.
+- **Threat Analysis & Testing:** Reconnaissance, vulnerability scanning, log auditing, and understanding attacker mindsets to strengthen system defenses.
+
+`OWASP Top 10` • `Network Security` • `Linux Hardening` • `Penetration Testing` • `Vulnerability Assessment` • `Cryptography & Auth`
 
 ---
 
@@ -58,26 +71,18 @@ I'm a developer passionate about turning ideas into functional code—whether it
 
 ---
 
-### 🌐 Servers & Projects
-
-- **Avpn** —  Plugin de minecraft , focada na proteção contra vpn
-- **Portifolio Web** — Site para conhecer melhor a pessoa 
-- **CookieMC** — Servidor de Minecraft no qual fiz parte , que faturou mais de 5k  
-
----
-
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=6&theme=tokyonight"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=devmencionasse&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devmencionasse&layout=compact&langs_count=6&theme=tokyonight"/>
 </div>
 
 ---
 
 ### 🌎 Connect With Me
 
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1536988323208241254)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/SEU-ID-DISCORD)
 
 ---
 
