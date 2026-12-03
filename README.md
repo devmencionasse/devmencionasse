@@ -13,11 +13,11 @@ Building scalable web applications, high-performance Minecraft systems, and secu
 
 I'm a developer passionate about turning ideas into functional, resilient code—spanning web applications, custom Minecraft networks, and cybersecurity.
 
-- 💻 **Web Development:** Building applications with JavaScript, Python, Java, and modern web technologies.
-- 🛡️ **Cybersecurity:** Studying and applying offensive and defensive security concepts across applications, networks, and servers.
-- 🎮 **Minecraft Engineering:** Developing custom plugins, packet-level mechanics, and optimized server systems.
-- 🧪 **Mindset:** Experimenting with new technologies, personal projects, and clean software architecture.
-- 📈 **Focus:** Continuous improvement through hands-on practice, security awareness, and problem-solving.
+-  **Web Development:** Building applications with JavaScript, Python, Java, and modern web technologies.
+-  **Cybersecurity:** Studying and applying offensive and defensive security concepts across applications, networks, and servers.
+-  **Minecraft Engineering:** Developing custom plugins, packet-level mechanics, and optimized server systems.
+-  **Mindset:** Experimenting with new technologies, personal projects, and clean software architecture.
+-  **Focus:** Continuous improvement through hands-on practice, security awareness, and problem-solving.
 
 ---
 
